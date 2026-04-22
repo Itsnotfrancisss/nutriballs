@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriBall - Healthy Snacks Marketing Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="NutriBall Logo" class="logo-img" onerror="this.style.display='none'">
+                <h2>🥗 NutriBall</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" onclick="navigateTo('home')">Home</a></li>
+                <li><a href="#about" class="nav-link" onclick="navigateTo('about')">About</a></li>
+                <li><a href="#product" class="nav-link" onclick="navigateTo('product')">Product</a></li>
+                <li><a href="#market" class="nav-link" onclick="navigateTo('market')">Market Research</a></li>
+                <li><a href="#contact" class="nav-link" onclick="navigateTo('contact')">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="section hero">
+        <div class="hero-content">
+            <h1 class="hero-title">NutriBall</h1>
+            <p class="hero-subtitle">Healthy • Affordable • Delicious</p>
+            <p class="hero-description">Your perfect nutritious snack for a healthier lifestyle</p>
+            <button class="cta-button" onclick="navigateTo('product')">Explore Product</button>
+        </div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About NutriBall</h2>
+            <div class="about-grid">
+                <div class="about-item fadeInLeft">
+                    <h3>Background</h3>
+                    <p>NutriBalls were created to provide a healthy, affordable, and delicious snack option for everyone. The idea started from the goal of offering a nutritious alternative to common junk foods that are high in salt and preservatives. NutriBalls are made from carefully selected ingredients to ensure that each bite is not only tasty but also beneficial to the body.</p>
+                </div>
+                <div class="about-item fadeInRight">
+                    <h3>Our Mission</h3>
+                    <p>NutriBall is committed to producing high-quality, nutritious, and affordable snack products made from carefully selected ingredients. We aim to promote healthy eating habits by offering a delicious alternative to junk food while ensuring cleanliness, safety, and customer satisfaction.</p>
+                </div>
+            </div>
+
+            <div class="business-info">
+                <h3>Business Information</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Registered Name</h4>
+                        <p>NutriBall</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Business Location</h4>
+                        <p>Brgy. Cabugao, Suyo Ilocos Sur</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>CEO</h4>
+                        <p>Asaldo Kristine Devine V.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Structure</h4>
+                        <p>Sole Proprietorship</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="org-chart">
+                <h3>Organizational Chart</h3>
+                <img src="images/orgchart.jpg" alt="Organizational Chart" class="org-chart-img">
+            </div>
+
+            <div class="vision-mission">
+                <div class="vision">
+                    <h3>Vision</h3>
+                    <p>To become a trusted and leading local snack brand known for providing nutritious, affordable, and delicious snack options that promote a healthy lifestyle in the community.</p>
+                </div>
+                <div class="mission">
+                    <h3>Mission</h3>
+                    <p>Through continuous improvement and innovation, we strive to serve students, workers, and families with convenient snacks that support a healthier lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section id="product" class="section product">
+        <div class="container">
+            <h2 class="section-title">Our Product</h2>
+            <div class="product-content">
+                <div class="product-image">
+                    <div class="product-placeholder">
+                        <img src="images/nutriball.png" alt="NutriBall Product">
+                        <div class="placeholder-text" style="display:none;">🥗 Product Image</div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>NutriBalls</h3>
+                    <p>NutriBalls are healthy bite-sized snacks made for energy and wellness. Made from carefully selected quality ingredients, each ball provides a nutritious boost perfect for busy students, workers, and families seeking healthy alternatives.</p>
+                    
+                    <div class="features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>✓ Made from nutritious and quality ingredients</li>
+                            <li>✓ Affordable and budget-friendly price</li>
+                            <li>✓ Convenient and easy-to-carry snack</li>
+                            <li>✓ Promotes healthy eating habits</li>
+                            <li>✓ Unique homemade taste that attracts customers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARKET RESEARCH SECTION -->
+    <section id="market" class="section market">
+        <div class="container">
+            <h2 class="section-title">Market Research (SWOT Analysis)</h2>
+            
+            <div class="swot-grid">
+                <div class="swot-card strength">
+                    <h3>Strengths</h3>
+                    <ul>
+                        <li>Made from nutritious and quality ingredients</li>
+                        <li>Affordable and budget-friendly price</li>
+                        <li>Convenient and easy-to-carry snack</li>
+                        <li>Promotes healthy eating habits</li>
+                        <li>Unique homemade taste</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card weakness">
+                    <h3>Weaknesses</h3>
+                    <ul>
+                        <li>Limited manpower for large orders</li>
+                        <li>Simple packaging</li>
+                        <li>Dependence on fresh ingredients</li>
+                        <li>Limited distribution channels</li>
+                        <li>Limited business experience</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card opportunity">
+                    <h3>Opportunities</h3>
+                    <ul>
+                        <li>Growing demand for healthy snacks</li>
+                        <li>Can sell in schools and offices</li>
+                        <li>Expansion through social media</li>
+                        <li>New flavors and variants</li>
+                        <li>Fitness community partnerships</li>
+                    </ul>
+                </div>
+
+                <div class="swot-card threat">
+                    <h3>Threats</h3>
+                    <ul>
+                        <li>Strong competition from brands</li>
+                        <li>Cheaper alternatives available</li>
+                        <li>Raw material price increase</li>
+                        <li>Changing customer preferences</li>
+                        <li>Economic challenges</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Info</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>📧 Email</h3>
+                        <p>nutriball@gmail.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>📍 Location</h3>
+                        <p>Brgy. Cabugao, Suyo Ilocos Sur</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>👤 Owner</h3>
+                        <p>Asaldo Kristine Devine V.</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>🏢 Business Name</h3>
+                        <p>NutriBall</p>
+                    </div>
+                </div>
+
+                <div class="course-info">
+                    <h3>Course Information</h3>
+                    <p><strong>In Partial Fulfillment of the Course:</strong><br>THC4 ENTREPRENEURSHIP - TOURISM AND HOSPITALITY</p>
+                    <p><strong>Submitted to:</strong><br>Ms. Ivy G. Acosta, CHMP, CGSP<br>Instructor</p>
+                    <p><strong>Prepared by:</strong><br>Asaldo, Kristine Devine V.<br>BSHM 1-F</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUSINESS DOCUMENTS SECTION -->
+    <section class="business-documents-section">
+        <div class="container">
+            <h3>Business Documents & Certifications</h3>
+            <div class="documents-grid">
+                <div class="document-card">
+                    <h4>📋 Business Permit (BIR)</h4>
+                    <img src="images/proof.png" alt="Business Permit" class="document-img">
+                </div>
+                <div class="document-card">
+                    <h4>🏆 Certificate</h4>
+                    <img src="images/proof2.png" alt="Certificate" class="document-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 NutriBall Marketing Plan. All rights reserved.</p>
+            <p>Healthy • Affordable • Delicious</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
